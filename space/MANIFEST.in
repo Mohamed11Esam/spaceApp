@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include space *.css
+recursive-include space *.csv
+recursive-include space *.html
+recursive-include space *.ico
+recursive-include space *.js
+recursive-include space *.json
+recursive-include space *.md
+recursive-include space *.png
+recursive-include space *.py
+recursive-include space *.svg
+recursive-include space *.txt
+recursive-exclude space *.pyc

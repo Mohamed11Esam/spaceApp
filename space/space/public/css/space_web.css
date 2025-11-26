@@ -1,0 +1,4 @@
+/* Example: Hide footer attribution */
+.footer-powered {
+    display: none !important;
+}

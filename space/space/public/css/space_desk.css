@@ -1,0 +1,9 @@
+/* Hide the help menu by default to prevent flickering */
+.dropdown-help {
+    display: none !important;
+}
+
+/* Custom styling for the navbar */
+.navbar {
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}

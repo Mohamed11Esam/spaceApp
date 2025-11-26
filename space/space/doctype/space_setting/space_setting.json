@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "creation": "2024-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_settings_tab",
+  "space_setting_section",
+  "ignore_onboard_whitelabel",
+  "column_break_3",
+  "hide_help_menu",
+  "column_break_5",
+  "disable_updates",
+  "logo_settings_tab",
+  "logo_setting_section",
+  "application_logo",
+  "column_break_2",
+  "navbar_settings_tab",
+  "navbar_setting_section",
+  "navbar_background_color",
+  "space_app_name",
+  "column_break_7",
+  "custom_navbar_title"
+ ],
+ "fields": [
+  {
+   "fieldname": "logo_setting_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "navbar_setting_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "In Hex Code",
+   "fieldname": "navbar_background_color",
+   "fieldtype": "Data",
+   "label": "Navbar Background Color"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "custom_navbar_title",
+   "fieldtype": "Data",
+   "label": "Navbar Title"
+  },
+  {
+   "fieldname": "space_setting_section",
+   "fieldtype": "Section Break",
+   "label": "Space Setting"
+  },
+  {
+   "default": "0",
+   "fieldname": "ignore_onboard_whitelabel",
+   "fieldtype": "Check",
+   "label": "Ignore Onboard Whitelabel"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "hide_help_menu",
+   "fieldtype": "Check",
+   "label": "Hide Help Menu"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable_updates",
+   "fieldtype": "Check",
+   "label": "Disable System Update Notification"
+  },
+  {
+   "fieldname": "space_app_name",
+   "fieldtype": "Data",
+   "label": "Space App Name"
+  },
+  {
+   "description": "Upload the logo as public so it can accessible at login page ",
+   "fieldname": "application_logo",
+   "fieldtype": "Attach",
+   "label": "Application Logo"
+  },
+  {
+   "fieldname": "logo_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Logo Settings"
+  },
+  {
+   "fieldname": "navbar_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Navbar Settings"
+  },
+  {
+   "fieldname": "general_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Settings"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Space",
+ "name": "Space Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
